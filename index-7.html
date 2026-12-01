@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>GOY 2027 registration outlook</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1221;--ink:#edf0f8;--mute:#8e98b4;--line:rgba(255,255,255,.1);--grid:rgba(255,255,255,.06);--tip:#edf0f8;--tipt:#0d1221}
+@media(prefers-color-scheme:light){:root{--bg:#f5f6fb;--ink:#141a2e;--mute:#5b6580;--line:rgba(20,26,46,.12);--grid:rgba(20,26,46,.07);--tip:#141a2e;--tipt:#f5f6fb}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 'DM Sans',system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:clamp(20px,5vw,64px) clamp(18px,4vw,40px) 80px}
+h1{font:500 clamp(40px,7.5vw,84px)/1 Fraunces,Georgia,serif;letter-spacing:-.02em;max-width:9em}
+.sub{color:var(--mute);max-width:34em;margin-top:18px}
+.ridge{display:block;width:100%;height:120px;margin:28px 0 8px}
+.ridge .ln{fill:none;stroke:url(#rg);stroke-width:2.2;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 2.6s .2s cubic-bezier(.5,0,.2,1) forwards}
+.ridge .fl{fill:url(#rg);opacity:0;animation:fi 2s 1.6s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}@keyframes fi{to{opacity:.1}}
+.stats{display:flex;flex-wrap:wrap}
+.stats div{flex:1 1 200px;padding:18px 24px 18px 0;margin-right:24px;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font:500 clamp(40px,6vw,64px)/1.05 Fraunces,Georgia,serif}
+.stats span{color:var(--mute);font-size:14px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin:30px 0 6px}
+.seg button{all:unset;cursor:pointer;padding:7px 18px;border-radius:999px;color:var(--mute);font:500 14px 'DM Sans',sans-serif;transition:background .25s,color .25s}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--mute);outline-offset:2px}
+.lab{color:var(--mute);font-size:14px}
+h2{font:500 clamp(26px,4vw,38px)/1.15 Fraunces,Georgia,serif;margin:56px 0 8px}
+.note{color:var(--mute);max-width:40em;font-size:15px;margin-bottom:20px}
+.row{display:grid;grid-template-columns:minmax(190px,250px) 1fr;gap:28px;padding:28px 0;border-top:1px solid var(--line);align-items:center}
+@media(max-width:720px){.row{grid-template-columns:1fr;gap:12px}}
+.row h3{font:500 30px/1.1 Fraunces,Georgia,serif}
+.n{margin:8px 0 0;color:var(--mute);font-size:15px}.n b{color:var(--ink);font-weight:600}
+.cap{height:4px;background:var(--line);border-radius:4px;position:relative;margin:16px 0 6px}
+.cap i{position:absolute;left:0;top:0;height:100%;border-radius:4px;width:0;transition:width 1.5s cubic-bezier(.2,.7,.2,1) .4s}
+.cap .p{opacity:.35}.go .cap i{width:var(--w)}
+small{color:var(--mute);font-size:13px}
+.ch{min-width:0}
+svg{display:block;overflow:visible;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.tip{z-index:3}
+.t{fill:var(--mute);font:11px 'DM Sans',sans-serif}.v{fill:var(--ink);font:600 13px 'DM Sans',sans-serif}
+.g{stroke:var(--grid)}.rf{stroke:var(--mute);stroke-dasharray:2 5;stroke-linecap:round}.td{stroke:var(--line);stroke-dasharray:3 4}.gd{stroke:var(--mute);opacity:0}
+.ac{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.pj{fill:none;stroke-width:3;stroke-dasharray:7 6;stroke-linecap:round}
+.dot{fill:var(--bg);stroke-width:2.5;opacity:0;transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s forwards cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+.tip{position:absolute;pointer-events:none;background:var(--tip);color:var(--tipt);padding:4px 10px;border-radius:8px;font-size:12px;opacity:0;transition:opacity .15s;white-space:nowrap;transform:translateX(-50%)}
+.method{border-top:1px solid var(--line);margin-top:24px;padding-top:24px;color:var(--mute);font-size:14px;max-width:46em}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Where GOY 2027 is heading</h1>
+<p class="sub">Registrations as of 1 December 2026, about 95 days before MSR, projected to event day from this year’s pace and last year’s curve.</p>
+<svg class="ridge" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#5fd3c4"/><stop offset=".5" stop-color="#ffb454"/><stop offset="1" stop-color="#ff8f6b"/></linearGradient></defs>
+<path class="fl" d="M0 110L90 70L150 90L260 30L340 80L430 50L520 95L610 20L700 85L790 55L880 100L1000 60V120H0Z"/>
+<path class="ln" pathLength="1" d="M0 110L90 70L150 90L260 30L340 80L430 50L520 95L610 20L700 85L790 55L880 100L1000 60"/>
+</svg>
+</header>
+
+<section class="stats" aria-label="Headline numbers">
+<div><b id="n1" data-v="0">0</b><span>registered today</span></div>
+<div><b id="n2" data-v="0">0</b><span>expected by the event</span></div>
+<div><b><span id="n3" data-v="0" style="font:inherit;color:inherit">0</span>%</b><span>of last year’s total of about 1,300</span></div>
+</section>
+
+<div class="lab" style="margin-top:26px">If the final stretch is</div>
+<div class="seg" role="group" aria-label="Scenario">
+<button data-s="low" aria-pressed="false">Quieter</button>
+<button data-s="base" aria-pressed="true">As expected</button>
+<button data-s="high" aria-pressed="false">Stronger</button>
+</div>
+
+<h2>All categories together</h2>
+<p class="note">The solid line is what has happened. The dashed line is the projection, and the soft band spans the quieter to stronger range. The dotted line marks last year’s total. Hover or touch the chart to read any day.</p>
+<div class="ch" id="cum"></div>
+
+<h2>Each category on its own</h2>
+<p class="note">Every category follows the same late-surge shape, anchored to today’s count. The bar under each name shows seats filled today and by the event.</p>
+<div id="rows"></div>
+
+<p class="method">How this is estimated: registrations rise slowly and then accelerate toward the event. A single curve, fitted to this year’s counts at 115, 110, 108 and 95 days out, is scaled to land at an event-day total of about 1,150, which is 88% of last year. Kedarnath is assumed to take a larger share of late registrations than it has so far. The quieter and stronger cases move the total to about 1,075 and 1,275. This is a model, not a forecast, and it will sharpen as more days are recorded.</p>
+</div>
+
+<script>
+const NS='http://www.w3.org/2000/svg',D0=95,B=1.206,S={low:.935,base:1,high:1.11},fmt=n=>Math.round(n).toLocaleString('en-US');
+const dark=!matchMedia('(prefers-color-scheme: light)').matches;
+const P=dark?{Kedarnath:'#ff8f6b',Kalpeshwar:'#f4c95d',Rudranath:'#b79cff',Tungnath:'#5fd3c4',Madhyamaheshwar:'#7fb2ff',T:'#ffb454'}:{Kedarnath:'#d9472b',Kalpeshwar:'#a8760a',Rudranath:'#7048c9',Tungnath:'#12877a',Madhyamaheshwar:'#2c64c4',T:'#c2560a'};
+const C={
+Kedarnath:{F:552,cap:1000,a:[[115,44],[110,57],[108,61],[95,83]]},
+Kalpeshwar:{F:253,cap:300,a:[[115,33],[110,36],[108,38],[95,46]]},
+Rudranath:{F:138,cap:200,a:[[115,16],[110,19],[108,20],[95,25]]},
+Tungnath:{F:127,cap:240,a:[[115,14],[110,16],[108,12],[95,23]]},
+Madhyamaheshwar:{F:80,cap:105,a:[[115,10],[110,10],[108,13],[95,17]]}};
+const TA=[[115,117],[110,138],[108,144],[95,194]];
+const mk=(F,v)=>{const a=D0/Math.pow(Math.log(F/v),1/B);return d=>F*Math.exp(-Math.pow(d/a,B))};
+const $=s=>document.querySelector(s);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e}
+let uid=0,sc='base',lastW=0;
+
+function chart(host,o){
+ host.innerHTML='';host.style.position='relative';
+ const W=host.clientWidth||320,H=o.h,l=42,r=14,t=18,b=28,id='k'+(uid++);
+ const X=d=>l+(120-d)/120*(W-l-r),Y=v=>H-b-v/o.ymax*(H-t-b);
+ const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,width:W,height:H},host);
+ const rc=el('rect',{x:X(95),y:0,width:0,height:H},el('clipPath',{id},el('defs',{},svg)));
+ for(let i=0;i<=4;i++){const v=o.ymax*i/4;el('line',{x1:l,x2:W-r,y1:Y(v),y2:Y(v),class:'g'},svg);el('text',{x:l-8,y:Y(v)+4,class:'t','text-anchor':'end'},svg).textContent=fmt(v)}
+ [120,90,60,30,0].forEach(d=>el('text',{x:X(d),y:H-8,class:'t','text-anchor':d==120?'start':d?'middle':'end'},svg).textContent=d==120?'120 days out':d?d:'event');
+ if(o.ref){el('line',{x1:l,x2:W-r,y1:Y(o.ref),y2:Y(o.ref),class:'rf'},svg);el('text',{x:l+4,y:Y(o.ref)-7,class:'t'},svg).textContent='last year, about 1,300'}
+ el('line',{x1:X(95),x2:X(95),y1:t,y2:H-b,class:'td'},svg);
+ el('text',{x:X(95),y:t-6,class:'t','text-anchor':'middle'},svg).textContent='today';
+ const ds=[...Array(39)].map((_,i)=>95-i*2.5),g=el('g',{'clip-path':`url(#${id})`},svg);
+ const ln=f=>ds.map((d,i)=>(i?'L':'M')+X(d).toFixed(1)+' '+Y(f(d)).toFixed(1)).join('');
+ el('path',{d:ln(o.hi)+ds.slice().reverse().map(d=>'L'+X(d).toFixed(1)+' '+Y(o.lo(d)).toFixed(1)).join('')+'Z',fill:o.c,'fill-opacity':.15},g);
+ el('path',{d:ln(o.f),class:'pj',stroke:o.c},g);
+ const e0=o.f(0);
+ el('circle',{cx:X(0),cy:Y(e0),r:4.5,fill:o.c},g);
+ el('text',{x:X(0)-10,y:Y(e0)-11,class:'v','text-anchor':'end'},g).textContent='about '+fmt(Math.round(e0/5)*5);
+ const act=el('path',{d:o.a.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join(''),class:'ac',stroke:o.c},svg);
+ const len=act.getTotalLength();act.style.strokeDasharray=len;act.style.strokeDashoffset=len;
+ const dots=o.a.map(p=>el('circle',{cx:X(p[0]),cy:Y(p[1]),r:4.5,class:'dot',stroke:o.c},svg));
+ const z=o.a[o.a.length-1],pu=el('circle',{cx:X(z[0]),cy:Y(z[1]),r:5,fill:'none',stroke:o.c},svg);
+ pu.innerHTML='<animate attributeName="r" values="5;17" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".7;0" dur="2.4s" repeatCount="indefinite"/>';
+ el('text',{x:X(z[0])-10,y:Y(z[1])-12,class:'v','text-anchor':'end'},svg).textContent=fmt(z[1]);
+ const tip=document.createElement('div');tip.className='tip';host.appendChild(tip);
+ const gd=el('line',{y1:t,y2:H-b,class:'gd'},svg);
+ let hideT;
+ const hide=()=>{tip.style.opacity=0;gd.style.opacity=0};
+ const show=ev=>{
+  clearTimeout(hideT);
+  const bb=svg.getBoundingClientRect(),x=(ev.clientX-bb.left)*W/bb.width,a=o.a;
+  let d=Math.max(0,Math.min(a[0][0],120-(x-l)/(W-l-r)*120)),v=null;
+  if(d>=95){for(let i=0;i<a.length-1;i++)if(d<=a[i][0]&&d>=a[i+1][0])v=a[i][1]+(a[i+1][1]-a[i][1])*(a[i][0]-d)/(a[i][0]-a[i+1][0])}else v=o.f(d);
+  if(v==null)return hide();
+  gd.setAttribute('x1',X(d));gd.setAttribute('x2',X(d));gd.style.opacity=.6;
+  tip.textContent=Math.round(d)+' days out: '+fmt(v)+(d>95?'':' (projected)');
+  tip.style.left=Math.max(70,Math.min(W-70,X(d)))+'px';tip.style.top=Math.max(0,Y(v)-40)+'px';tip.style.opacity=1};
+ svg.onpointerdown=ev=>{if(ev.pointerType!=='mouse')try{svg.setPointerCapture(ev.pointerId)}catch(e){}show(ev)};
+ svg.onpointermove=show;
+ svg.onpointerleave=ev=>{if(ev.pointerType==='mouse')hide()};
+ svg.onpointerup=ev=>{if(ev.pointerType!=='mouse')hideT=setTimeout(hide,2500)};
+ svg.onpointercancel=()=>{hideT=setTimeout(hide,1500)};
+ return()=>{
+  act.style.transition='none';act.style.strokeDashoffset=len;void act.getBoundingClientRect();
+  act.style.transition='stroke-dashoffset 1.4s cubic-bezier(.5,0,.2,1)';act.style.strokeDashoffset=0;
+  dots.forEach((c,i)=>{c.classList.remove('pop');void c.getBoundingClientRect();c.style.animationDelay=(.25+i*.33)+'s';c.classList.add('pop')});
+  const t0=performance.now()+1300,w=W-X(95)+4;rc.setAttribute('width',0);
+  (function s(n){const p=Math.min(Math.max((n-t0)/1800,0),1);rc.setAttribute('width',w*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(s)})(performance.now());
+ }
+}
+
+function cu(e,to){const f=+e.dataset.v;e.dataset.v=to;const t0=performance.now();(function s(n){const p=Math.min((n-t0)/1300,1);e.textContent=fmt(f+(to-f)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(s)})(t0)}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target._play();io.unobserve(e.target)}}),{threshold:.3});
+
+function build(){
+ lastW=document.body.clientWidth;
+ const cm=Object.entries(C).map(([k,o])=>{const v=o.a[o.a.length-1][1];return{k,o,v,f:mk(o.F*S[sc],v),lo:mk(o.F*S.low,v),hi:mk(o.F*S.high,v)}});
+ const sum=g=>d=>cm.reduce((s,m)=>s+m[g](d),0);
+ const tot={f:sum('f'),lo:sum('lo'),hi:sum('hi')},fin=Math.round(tot.f(0)/5)*5;
+ cu($('#n1'),194);cu($('#n2'),fin);cu($('#n3'),Math.round(fin/13));
+ chart($('#cum'),{...tot,a:TA,c:P.T,ymax:1400,ref:1300,h:360})();
+ const rows=$('#rows');rows.innerHTML='';
+ cm.forEach(m=>{
+  const r=document.createElement('div'),pc=m.f(0)/m.o.cap*100;r.className='row';
+  r.innerHTML=`<div><h3 style="color:${P[m.k]}">${m.k}</h3><p class="n"><b>${m.v}</b> registered today<br>about <b>${fmt(Math.round(m.f(0)/5)*5)}</b> by the event</p><div class="cap"><i class="p" style="--w:${pc}%;background:${P[m.k]}"></i><i style="--w:${m.v/m.o.cap*100}%;background:${P[m.k]}"></i></div><small>${Math.round(pc)}% of ${fmt(m.o.cap)} seats by the event</small></div><div class="ch"></div>`;
+  rows.appendChild(r);
+  const pl=chart(r.querySelector('.ch'),{...m,a:m.o.a,c:P[m.k],ymax:Math.ceil(m.o.F*S.high*1.08/50)*50,h:200});
+  r._play=()=>{pl();r.classList.remove('go');void r.offsetWidth;r.classList.add('go')};
+  io.observe(r)});
+}
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{
+ sc=b.dataset.s;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));build()});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(document.body.clientWidth!==lastW)build()},250)});
+build();
+</script>
+</body>
+</html>
