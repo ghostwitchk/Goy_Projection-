@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<title>Registration outlook 2027</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1221;--ink:#edf0f8;--mute:#8e98b4;--line:rgba(255,255,255,.1);--grid:rgba(255,255,255,.06);--tip:#edf0f8;--tipt:#0d1221}
+@media(prefers-color-scheme:light){:root{--bg:#f5f6fb;--ink:#141a2e;--mute:#5b6580;--line:rgba(20,26,46,.12);--grid:rgba(20,26,46,.07);--tip:#141a2e;--tipt:#f5f6fb}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.6 'DM Sans',system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:clamp(20px,5vw,64px) clamp(18px,4vw,40px) 80px}
+h1{font:500 clamp(40px,7.5vw,84px)/1 Fraunces,Georgia,serif;letter-spacing:-.02em;max-width:9em}
+.sub{color:var(--mute);max-width:34em;margin-top:18px}
+.ridge{display:block;width:100%;height:120px;margin:28px 0 8px}
+.ridge .ln{fill:none;stroke:url(#rg);stroke-width:2.2;stroke-dasharray:1;stroke-dashoffset:1;animation:dr 2.6s .2s cubic-bezier(.5,0,.2,1) forwards}
+.ridge .fl{fill:url(#rg);opacity:0;animation:fi 2s 1.6s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}@keyframes fi{to{opacity:.1}}
+.stats{display:flex;flex-wrap:wrap}
+.stats div{flex:1 1 200px;padding:18px 24px 18px 0;margin-right:24px;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font:500 clamp(40px,6vw,64px)/1.05 Fraunces,Georgia,serif}
+.stats span{color:var(--mute);font-size:14px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;margin:30px 0 6px}
+.seg button{all:unset;cursor:pointer;padding:7px 18px;border-radius:999px;color:var(--mute);font:500 14px 'DM Sans',sans-serif;transition:background .25s,color .25s}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible{outline:2px solid var(--mute);outline-offset:2px}
+.lab{color:var(--mute);font-size:14px}
+h2{font:500 clamp(26px,4vw,38px)/1.15 Fraunces,Georgia,serif;margin:56px 0 8px}
+.note{color:var(--mute);max-width:40em;font-size:15px;margin-bottom:20px}
+.row{display:grid;grid-template-columns:minmax(190px,250px) 1fr;gap:28px;padding:28px 0;border-top:1px solid var(--line);align-items:center}
+@media(max-width:720px){.row{grid-template-columns:1fr;gap:12px}}
+.row h3{font:500 30px/1.1 Fraunces,Georgia,serif}
+.n{margin:8px 0 0;color:var(--mute);font-size:15px}.n b{color:var(--ink);font-weight:600}
+.cap{height:4px;background:var(--line);border-radius:4px;position:relative;margin:16px 0 6px}
+.cap i{position:absolute;left:0;top:0;height:100%;border-radius:4px;width:0;transition:width 1.5s cubic-bezier(.2,.7,.2,1) .4s}
+.cap .p{opacity:.35}.go .cap i{width:var(--w)}
+small{color:var(--mute);font-size:13px}
+.ch{min-width:0}
+svg{display:block;overflow:visible;touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.tip{z-index:3}
+.t{fill:var(--mute);font:11px 'DM Sans',sans-serif}.v{fill:var(--ink);font:600 13px 'DM Sans',sans-serif}
+.g{stroke:var(--grid)}.rf{stroke:var(--mute);stroke-dasharray:2 5;stroke-linecap:round}.td{stroke:var(--line);stroke-dasharray:3 4}.gd{stroke:var(--mute);opacity:0}
+.ac{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.pj{fill:none;stroke-width:3;stroke-dasharray:7 6;stroke-linecap:round}
+.dot{fill:var(--bg);stroke-width:2.5;opacity:0;transform-box:fill-box;transform-origin:center}
+.pop{animation:pop .5s forwards cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{opacity:0;transform:scale(0)}to{opacity:1;transform:scale(1)}}
+.tip{position:absolute;pointer-events:none;background:var(--tip);color:var(--tipt);padding:4px 10px;border-radius:8px;font-size:12px;opacity:0;transition:opacity .15s;white-space:nowrap;transform:translateX(-50%)}
+.method{border-top:1px solid var(--line);margin-top:24px;padding-top:24px;color:var(--mute);font-size:14px;max-width:46em}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+.tabs{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;margin:0 0 30px;padding:4px;border-radius:999px;border:1px solid var(--line);background:var(--grid)}
+.tabs .thumb{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--ink);transition:transform .4s cubic-bezier(.3,1.1,.4,1)}
+.tabs[data-on=msr] .thumb{transform:translateX(100%)}
+.tabs button{all:unset;position:relative;z-index:1;cursor:pointer;text-align:center;padding:8px 22px;border-radius:999px;color:var(--mute);font:600 13px/1.2 'DM Sans',sans-serif;letter-spacing:.02em;white-space:nowrap;transition:color .3s}
+.tabs button b{font:inherit}
+.tabs button small{display:none}
+.tabs button:hover{color:var(--ink)}
+.tabs button[aria-selected=true]{color:var(--bg)}
+.tabs button:focus-visible{outline:2px solid var(--mute);outline-offset:2px}
+.panel:not([hidden]){animation:pin .55s cubic-bezier(.2,.7,.2,1) both}
+@keyframes pin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.cmp .cl{display:grid;grid-template-columns:42px 1fr 44px;align-items:center;gap:10px;margin:12px 0}
+.cl span{color:var(--mute);font-size:13px}.cl em{font:600 14px 'DM Sans',sans-serif;font-style:normal;text-align:right}
+.bar{height:10px;border-radius:10px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:10px;transition:width 1.4s cubic-bezier(.2,.7,.2,1) .3s}
+.bar i.p{opacity:.4}.go .bar i{width:var(--w)}.cl:nth-child(2) .bar i{transition-delay:.75s}
+.panel[hidden]{display:none}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0}
+.kpi{padding:18px;border:1px solid var(--line);border-radius:14px}
+.kpi b{display:block;font:500 clamp(28px,4vw,42px)/1.1 Fraunces,Georgia,serif}
+.kpi span{font-size:13px;color:var(--mute)}
+.table-wrap{overflow-x:auto;margin:18px 0 26px}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right}
+th{color:var(--mute);font-weight:600;background:var(--grid)}
+th:first-child,td:first-child{text-align:left}
+tr.total td{font-weight:700;border-top:1px solid var(--mute)}
+.msr-note{color:var(--mute);font-size:14px;max-width:55em;margin:8px 0 20px}
+.barline{height:9px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:7px}
+.barline i{display:block;height:100%;border-radius:9px}
+.scenarios{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.scenarios button{all:unset;cursor:pointer;border:1px solid var(--line);padding:8px 14px;border-radius:999px;color:var(--mute);font-size:13px}
+.scenarios button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.chartbox{border:1px solid var(--line);border-radius:12px;padding:16px;margin:22px 0;overflow:hidden}
+.chartbox svg{width:100%;height:auto}
+.legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:13px;margin:8px 0}
+.legend span:before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:var(--sw)}
+@media(max-width:600px){.kpi{padding:14px}table{font-size:12px}th,td{padding:8px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="tabs" role="tablist" aria-label="Registration dashboards" data-on="goy">
+<span class="thumb" aria-hidden="true"></span>
+<button id="tab-goy" role="tab" aria-selected="true" aria-controls="goyPanel"><b>GOY 2027</b><small>5 categories</small></button>
+<button id="tab-msr" role="tab" aria-selected="false" aria-controls="msrPanel" tabindex="-1"><b>MSR 2027</b><small>7 categories</small></button>
+</nav>
+<section class="panel" id="goyPanel" role="tabpanel" aria-labelledby="tab-goy">
+<header>
+<h1>Where GOY 2027 is heading</h1>
+<p class="sub">Registrations as of 9 December 2026, about 87 days before MSR, projected to event day from this year’s pace and last year’s curve. Today’s 244 is 11% behind the 275 of a year ago.</p>
+<svg class="ridge" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#5fd3c4"/><stop offset=".5" stop-color="#ffb454"/><stop offset="1" stop-color="#ff8f6b"/></linearGradient></defs>
+<path class="fl" d="M0 110L90 70L150 90L260 30L340 80L430 50L520 95L610 20L700 85L790 55L880 100L1000 60V120H0Z"/>
+<path class="ln" pathLength="1" d="M0 110L90 70L150 90L260 30L340 80L430 50L520 95L610 20L700 85L790 55L880 100L1000 60"/>
+</svg>
+</header>
+
+<section class="stats" aria-label="Headline numbers">
+<div><b id="n1" data-v="0">0</b><span>registered today</span></div>
+<div><b id="n2" data-v="0">0</b><span>expected by the event</span></div>
+<div><b><span id="n3" data-v="0" style="font:inherit;color:inherit">0</span>%</b><span>of last year’s total of about 1,300</span></div>
+</section>
+
+<div class="lab" style="margin-top:26px">If the final stretch is</div>
+<div class="seg" role="group" aria-label="Scenario">
+<button data-s="low" aria-pressed="false">Quieter</button>
+<button data-s="base" aria-pressed="true">As expected</button>
+<button data-s="high" aria-pressed="false">Stronger</button>
+</div>
+
+<h2>All categories together</h2>
+<p class="note">The solid line is what has happened. The dashed line is the projection, and the soft band spans the quieter to stronger range. The dotted line marks last year’s total. Hover or touch the chart to read any day.</p>
+<div class="ch" id="cum"></div>
+
+<h2>Each category on its own</h2>
+<p class="note">Every category follows the same late-surge shape, anchored to today’s count. The bar under each name shows seats filled today and by the event.</p>
+<div id="rows"></div>
+
+<p class="method">How this is estimated: registrations rise slowly and then accelerate toward the event. A single curve, fitted to this year’s counts at 115, 110, 108, 95 and 87 days out, is scaled to land at an event-day total of about 1,150, which is 88% of last year; today’s 244 is 89% of last year’s 275 at the same point, so the estimate holds. Madhyamaheshwar includes its “– I” variant (17 + 1). Kedarnath is assumed to take a larger share of late registrations than it has so far. The quieter and stronger cases move the total to about 1,075 and 1,275. This is a model, not a forecast, and it will sharpen as more days are recorded.</p>
+
+</section>
+
+<section class="panel" id="msrPanel" role="tabpanel" aria-labelledby="tab-msr" hidden>
+<header>
+<h1>Where MSR 2027 is heading</h1>
+<p class="sub">Registrations 85 days before MSR, set against 2025 and 2026 at the same point, and projected to event day from last year’s conversion.</p>
+<svg class="ridge" id="msrRidge" viewBox="0 0 1000 120" preserveAspectRatio="none" aria-hidden="true">
+<defs><linearGradient id="rg2" x1="0" x2="1"><stop offset="0" stop-color="#5fd3c4"/><stop offset=".5" stop-color="#ffb454"/><stop offset="1" stop-color="#ff8f6b"/></linearGradient></defs>
+<path class="fl" style="fill:url(#rg2)" d="M0 112C180 110 360 104 540 86S860 34 1000 8V120H0Z"/>
+<path class="ln" style="stroke:url(#rg2)" pathLength="1" d="M0 112C180 110 360 104 540 86S860 34 1000 8"/>
+</svg>
+</header>
+<section class="stats" aria-label="Headline numbers">
+<div><b id="m1" data-v="0">0</b><span>registered at 85 days out</span></div>
+<div><b id="m2" data-v="0">0</b><span>expected by the event</span></div>
+<div><b><span id="m3" data-v="0" style="font:inherit;color:inherit">0</span>%</b><span>of last year’s total of 42,909</span></div>
+</section>
+<div class="lab" style="margin-top:26px">If the final stretch is</div>
+<div class="seg" role="group" aria-label="MSR scenario">
+<button data-m="low" aria-pressed="false">Quieter</button>
+<button data-m="base" aria-pressed="true">As expected</button>
+<button data-m="high" aria-pressed="false">Stronger</button>
+</div>
+<h2>Heading to event day</h2>
+<p class="note">The solid line is what has happened. The dashed line is the projection and the soft band spans the quieter (−10%) to stronger (+10%) range. The dotted line marks last year’s final total. Hover or touch the chart to read any day.</p>
+<div class="ch" id="msrCum"></div>
+<h2>Ahead of both previous years</h2>
+<p class="note">Checkpoints from 124 to 85 days out. 2025 is only available from 114 days out.</p>
+<div class="legend" id="yoyLeg"></div>
+<div class="ch" id="msrYoy"></div>
+<h2>Each category on its own</h2>
+<p class="note">Seats filled at 85 days, 2026 against 2027. Bars share one scale, so categories compare directly. Category-level event-day projections are not shown because category conversion rates were not supplied.</p>
+<div id="msrRows"></div>
+<h2>Key numbers — 85 days before MSR</h2>
+<p class="msr-note">2027 has 1,232 registrations, compared with 579 in 2026 (+112.8%) and 804 in 2025 (+53.2%).</p>
+<div class="table-wrap"><table><thead><tr><th>Year</th><th>Registrations</th><th>Change vs previous year</th><th>What it means</th></tr></thead><tbody>
+<tr><td>2025</td><td>804</td><td>—</td><td>Baseline comparison</td></tr>
+<tr><td>2026</td><td>579</td><td>−28.0%</td><td>Below 2025 at the same point</td></tr>
+<tr><td>2027</td><td>1,232</td><td>+112.8%</td><td>More than double 2026</td></tr>
+</tbody></table></div>
+<h2>Overall registrations by days before MSR</h2>
+<p class="msr-note">The report contains the following checkpoints. 2025 data is available only from 114 days out; earlier values were not supplied in the screenshot.</p>
+<div class="table-wrap"><table><thead><tr><th>Days before MSR</th><th>2025</th><th>2026</th><th>2027</th><th>2027 vs 2026</th></tr></thead><tbody>
+<tr><td>124</td><td>—</td><td>243</td><td>471</td><td>+93.8%</td></tr>
+<tr><td>122</td><td>—</td><td>246</td><td>477</td><td>+93.9%</td></tr>
+<tr><td>120</td><td>—</td><td>254</td><td>499</td><td>+96.5%</td></tr>
+<tr><td>116</td><td>—</td><td>266</td><td>519</td><td>+95.1%</td></tr>
+<tr><td>114</td><td>350</td><td>291</td><td>600</td><td>+106.2%</td></tr>
+<tr><td>110</td><td>386</td><td>310</td><td>657</td><td>+111.9%</td></tr>
+<tr><td>108</td><td>414</td><td>315</td><td>670</td><td>+112.7%</td></tr>
+<tr><td>102</td><td>469</td><td>386</td><td>786</td><td>+103.6%</td></tr>
+<tr><td>94</td><td>624</td><td>450</td><td>962</td><td>+113.8%</td></tr>
+<tr class="total"><td>85</td><td>804</td><td>579</td><td>1,232</td><td>+112.8%</td></tr>
+</tbody></table></div>
+<h2>Category comparison at 85 days</h2>
+<p class="msr-note">Godavari contributes 30.2% of current 2027 registrations and 40.0% of the total increase over 2026.</p>
+<div class="table-wrap"><table><thead><tr><th>Category</th><th>2026</th><th>2027</th><th>Difference</th><th>% change</th><th>Share of 2027</th><th>Share of growth</th></tr></thead><tbody>
+<tr><td>Godavari</td><td>111</td><td>372</td><td>+261</td><td>+235.1%</td><td>30.2%</td><td>40.0%</td></tr>
+<tr><td>Brahmaputra</td><td>142</td><td>297</td><td>+155</td><td>+109.2%</td><td>24.1%</td><td>23.7%</td></tr>
+<tr><td>Hemavati</td><td>110</td><td>158</td><td>+48</td><td>+43.6%</td><td>12.8%</td><td>7.4%</td></tr>
+<tr><td>Tunga</td><td>97</td><td>140</td><td>+43</td><td>+44.3%</td><td>11.4%</td><td>6.6%</td></tr>
+<tr><td>Cauvery</td><td>60</td><td>135</td><td>+75</td><td>+125.0%</td><td>11.0%</td><td>11.5%</td></tr>
+<tr><td>Sindhu</td><td>29</td><td>87</td><td>+58</td><td>+200.0%</td><td>7.1%</td><td>8.9%</td></tr>
+<tr><td>Jhelum</td><td>30</td><td>43</td><td>+13</td><td>+43.3%</td><td>3.5%</td><td>2.0%</td></tr>
+<tr class="total"><td>TOTAL</td><td>579</td><td>1,232</td><td>+653</td><td>+112.8%</td><td>100%</td><td>100%</td></tr>
+</tbody></table></div>
+<p class="method">How this is estimated: the baseline multiplies today’s 1,232 by last year’s final-to-85-day multiplier (42,909 ÷ 579 = 74.11×), giving about 91,300. The quieter and stronger cases are simple −10% and +10% sensitivity cases, not historical confidence intervals. Only the start and end of the dashed curve come from the data; its slow-then-surging shape is borrowed from the GOY model and is illustrative.</p>
+</section>
+
+<script>
+const NS='http://www.w3.org/2000/svg',D0=87,B=1.206,S={low:.935,base:1,high:1.11},fmt=n=>Math.round(n).toLocaleString('en-US');
+const dark=!matchMedia('(prefers-color-scheme: light)').matches;
+const P=dark?{Kedarnath:'#ff8f6b',Kalpeshwar:'#f4c95d',Rudranath:'#b79cff',Tungnath:'#5fd3c4',Madhyamaheshwar:'#7fb2ff',T:'#ffb454'}:{Kedarnath:'#d9472b',Kalpeshwar:'#a8760a',Rudranath:'#7048c9',Tungnath:'#12877a',Madhyamaheshwar:'#2c64c4',T:'#c2560a'};
+const C={
+Kedarnath:{F:552,cap:1000,a:[[115,44],[110,57],[108,61],[95,83],[87,113]],p:156},
+Kalpeshwar:{F:253,cap:300,a:[[115,33],[110,36],[108,38],[95,46],[87,54]],p:33},
+Rudranath:{F:138,cap:200,a:[[115,16],[110,19],[108,20],[95,25],[87,32]],p:40},
+Tungnath:{F:127,cap:240,a:[[115,14],[110,16],[108,12],[95,23],[87,27]],p:46},
+Madhyamaheshwar:{F:80,cap:105,a:[[115,10],[110,10],[108,13],[95,17],[87,18]],p:0}};
+const TA=[[115,117],[110,138],[108,144],[95,194],[87,244]];
+const mk=(F,v,d0=D0)=>{const a=d0/Math.pow(Math.log(F/v),1/B);return d=>F*Math.exp(-Math.pow(d/a,B))};
+const $=s=>document.querySelector(s);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e}
+let uid=0,sc='base',lastW=0;const built={goy:false,msr:false};
+
+function chart(host,o){
+ host.innerHTML='';host.style.position='relative';
+ const W=host.clientWidth||320,H=o.h,l=42,r=14,t=18,b=28,id='k'+(uid++),XM=o.xm||120,T0=o.t0||D0;
+ const X=d=>l+(XM-d)/XM*(W-l-r),Y=v=>H-b-v/o.ymax*(H-t-b);
+ const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,width:W,height:H},host);
+ const rc=el('rect',{x:X(T0),y:0,width:0,height:H},el('clipPath',{id},el('defs',{},svg)));
+ for(let i=0;i<=4;i++){const v=o.ymax*i/4;el('line',{x1:l,x2:W-r,y1:Y(v),y2:Y(v),class:'g'},svg);el('text',{x:l-8,y:Y(v)+4,class:'t','text-anchor':'end'},svg).textContent=fmt(v)}
+ (o.ticks||[120,90,60,30,0]).forEach((d,i)=>el('text',{x:X(d),y:H-8,class:'t','text-anchor':!i?'start':d?'middle':'end'},svg).textContent=!i?d+' days out':d?d:'event');
+ if(o.ref){el('line',{x1:l,x2:W-r,y1:Y(o.ref),y2:Y(o.ref),class:'rf'},svg);el('text',{x:l+4,y:Y(o.ref)-7,class:'t'},svg).textContent=o.rt||'last year, about 1,300'}
+ el('line',{x1:X(T0),x2:X(T0),y1:t,y2:H-b,class:'td'},svg);
+ el('text',{x:X(T0),y:t-6,class:'t','text-anchor':'middle'},svg).textContent='today';
+ const ds=[...Array(39)].map((_,i)=>T0-i*T0/38),g=el('g',{'clip-path':`url(#${id})`},svg);
+ const ln=f=>ds.map((d,i)=>(i?'L':'M')+X(d).toFixed(1)+' '+Y(f(d)).toFixed(1)).join('');
+ el('path',{d:ln(o.hi)+ds.slice().reverse().map(d=>'L'+X(d).toFixed(1)+' '+Y(o.lo(d)).toFixed(1)).join('')+'Z',fill:o.c,'fill-opacity':.15},g);
+ el('path',{d:ln(o.f),class:'pj',stroke:o.c},g);
+ const e0=o.f(0);
+ el('circle',{cx:X(0),cy:Y(e0),r:4.5,fill:o.c},g);
+ el('text',{x:X(0)-10,y:Y(e0)-11,class:'v','text-anchor':'end'},g).textContent='about '+fmt(Math.round(e0/(o.rd||5))*(o.rd||5));
+ const act=el('path',{d:o.a.map((p,i)=>(i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join(''),class:'ac',stroke:o.c},svg);
+ const len=act.getTotalLength();act.style.strokeDasharray=len;act.style.strokeDashoffset=len;
+ const dots=o.a.map(p=>el('circle',{cx:X(p[0]),cy:Y(p[1]),r:4.5,class:'dot',stroke:o.c},svg));
+ const z=o.a[o.a.length-1],pu=el('circle',{cx:X(z[0]),cy:Y(z[1]),r:5,fill:'none',stroke:o.c},svg);
+ pu.innerHTML='<animate attributeName="r" values="5;17" dur="2.4s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".7;0" dur="2.4s" repeatCount="indefinite"/>';
+ el('text',{x:X(z[0])-10,y:Y(z[1])-12,class:'v','text-anchor':'end'},svg).textContent=fmt(z[1]);
+ const tip=document.createElement('div');tip.className='tip';host.appendChild(tip);
+ const gd=el('line',{y1:t,y2:H-b,class:'gd'},svg);
+ let hideT;
+ const hide=()=>{tip.style.opacity=0;gd.style.opacity=0};
+ const show=ev=>{
+  clearTimeout(hideT);
+  const bb=svg.getBoundingClientRect(),x=(ev.clientX-bb.left)*W/bb.width,a=o.a;
+  let d=Math.max(0,Math.min(a[0][0],XM-(x-l)/(W-l-r)*XM)),v=null;
+  if(d>=T0){for(let i=0;i<a.length-1;i++)if(d<=a[i][0]&&d>=a[i+1][0])v=a[i][1]+(a[i+1][1]-a[i][1])*(a[i][0]-d)/(a[i][0]-a[i+1][0])}else v=o.f(d);
+  if(v==null)return hide();
+  gd.setAttribute('x1',X(d));gd.setAttribute('x2',X(d));gd.style.opacity=.6;
+  tip.textContent=Math.round(d)+' days out: '+fmt(v)+(d>T0?'':' (projected)');
+  tip.style.left=Math.max(70,Math.min(W-70,X(d)))+'px';tip.style.top=Math.max(0,Y(v)-40)+'px';tip.style.opacity=1};
+ svg.onpointerdown=ev=>{if(ev.pointerType!=='mouse')try{svg.setPointerCapture(ev.pointerId)}catch(e){}show(ev)};
+ svg.onpointermove=show;
+ svg.onpointerleave=ev=>{if(ev.pointerType==='mouse')hide()};
+ svg.onpointerup=ev=>{if(ev.pointerType!=='mouse')hideT=setTimeout(hide,2500)};
+ svg.onpointercancel=()=>{hideT=setTimeout(hide,1500)};
+ return()=>{
+  act.style.transition='none';act.style.strokeDashoffset=len;void act.getBoundingClientRect();
+  act.style.transition='stroke-dashoffset 1.4s cubic-bezier(.5,0,.2,1)';act.style.strokeDashoffset=0;
+  dots.forEach((c,i)=>{c.classList.remove('pop');void c.getBoundingClientRect();c.style.animationDelay=(.25+i*.33)+'s';c.classList.add('pop')});
+  const t0=performance.now()+1300,w=W-X(T0)+4;rc.setAttribute('width',0);
+  (function s(n){const p=Math.min(Math.max((n-t0)/1800,0),1);rc.setAttribute('width',w*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(s)})(performance.now());
+ }
+}
+
+function cu(e,to){const f=+e.dataset.v;e.dataset.v=to;const t0=performance.now();(function s(n){const p=Math.min((n-t0)/1300,1);e.textContent=fmt(f+(to-f)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(s)})(t0)}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target._play();io.unobserve(e.target)}}),{threshold:.3});
+
+function build(){
+ lastW=document.body.clientWidth;built.goy=true;
+ const cm=Object.entries(C).map(([k,o])=>{const v=o.a[o.a.length-1][1];return{k,o,v,f:mk(o.F*S[sc],v),lo:mk(o.F*S.low,v),hi:mk(o.F*S.high,v)}});
+ const sum=g=>d=>cm.reduce((s,m)=>s+m[g](d),0);
+ const tot={f:sum('f'),lo:sum('lo'),hi:sum('hi')},fin=Math.round(tot.f(0)/5)*5;
+ cu($('#n1'),244);cu($('#n2'),fin);cu($('#n3'),Math.round(fin/13));
+ chart($('#cum'),{...tot,a:TA,c:P.T,ymax:1400,ref:1300,h:360})();
+ const rows=$('#rows');rows.innerHTML='';
+ cm.forEach(m=>{
+  const r=document.createElement('div'),pc=m.f(0)/m.o.cap*100;r.className='row';
+  r.innerHTML=`<div><h3 style="color:${P[m.k]}">${m.k}</h3><p class="n"><b>${m.v}</b> registered today<br>about <b>${fmt(Math.round(m.f(0)/5)*5)}</b> by the event</p><p class="n" style="margin-top:2px">${m.o.p?`${m.o.p} a year ago (${(m.v>=m.o.p?'+':'−')+Math.abs(Math.round((m.v-m.o.p)/m.o.p*100))}%)`:'none a year ago'}</p><div class="cap"><i class="p" style="--w:${pc}%;background:${P[m.k]}"></i><i style="--w:${m.v/m.o.cap*100}%;background:${P[m.k]}"></i></div><small>${Math.round(pc)}% of ${fmt(m.o.cap)} seats by the event</small></div><div class="ch"></div>`;
+  rows.appendChild(r);
+  const pl=chart(r.querySelector('.ch'),{...m,a:m.o.a,c:P[m.k],ymax:Math.ceil(m.o.F*S.high*1.08/50)*50,h:200});
+  r._play=()=>{pl();r.classList.remove('go');void r.offsetWidth;r.classList.add('go')};
+  io.observe(r)});
+}
+document.querySelectorAll('.seg button[data-s]').forEach(b=>b.onclick=()=>{
+ sc=b.dataset.s;document.querySelectorAll('.seg button[data-s]').forEach(x=>x.setAttribute('aria-pressed',x===b));build()});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(document.body.clientWidth===lastW)return;lastW=document.body.clientWidth;built.goy=built.msr=false;showPanel($('.tabs').dataset.on)},250)});
+
+build();
+
+// Dashboard tabs
+const tabs=$('.tabs'),tb={goy:$('#tab-goy'),msr:$('#tab-msr')};
+function showPanel(w,push){
+ const g=w==='goy';
+ $('#goyPanel').hidden=!g;$('#msrPanel').hidden=g;tabs.dataset.on=w;
+ for(const k in tb){tb[k].setAttribute('aria-selected',k===w);tb[k].tabIndex=k===w?0:-1}
+ if(g){if(!built.goy)build()}else buildMsr();
+ if(push)try{history.replaceState(null,'','#'+w)}catch(e){}
+}
+tb.goy.onclick=()=>showPanel('goy',1);tb.msr.onclick=()=>showPanel('msr',1);
+tabs.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const w=e.key==='ArrowRight'?'msr':'goy';showPanel(w,1);tb[w].focus()}};
+
+// MSR 2027
+const MA=[[124,471],[122,477],[120,499],[116,519],[114,600],[110,657],[108,670],[102,786],[94,962],[85,1232]],
+M26=[[124,243],[122,246],[120,254],[116,266],[114,291],[110,310],[108,315],[102,386],[94,450],[85,579]],
+M25=[[114,350],[110,386],[108,414],[102,469],[94,624],[85,804]],
+MCAT=[['Godavari', 111, 372], ['Brahmaputra', 142, 297], ['Hemavati', 110, 158], ['Tunga', 97, 140], ['Cauvery', 60, 135], ['Sindhu', 29, 87], ['Jhelum', 30, 43]],
+MC=dark?['#5fd3c4','#ff8f6b','#f4c95d','#b79cff','#7fb2ff','#ff7eb6','#a3e07a']:['#12877a','#d9472b','#a8760a','#7048c9','#2c64c4','#c0306f','#4d8a1f'],
+MS={low:.9,base:1,high:1.1},MB=1232*42909/579;
+let msc='base';
+
+function yoy(host){
+ host.innerHTML='';host.style.position='relative';
+ const W=host.clientWidth||320,H=300,l=42,r=52,t=18,b=28,x0=125,x1=85,ym=1400;
+ const X=d=>l+(x0-d)/(x0-x1)*(W-l-r),Y=v=>H-b-v/ym*(H-t-b);
+ const svg=el('svg',{viewBox:`0 0 ${W} ${H}`,width:W,height:H},host);
+ for(let i=0;i<=4;i++){const v=ym*i/4;el('line',{x1:l,x2:W-r,y1:Y(v),y2:Y(v),class:'g'},svg);el('text',{x:l-8,y:Y(v)+4,class:'t','text-anchor':'end'},svg).textContent=fmt(v)}
+ [124,110,95,85].forEach((d,i)=>el('text',{x:X(d),y:H-8,class:'t','text-anchor':!i?'start':d==85?'end':'middle'},svg).textContent=!i?'124 days out':d);
+ const SS=[[M25,dark?'#8e98b4':'#5b6580'],[M26,P.Kalpeshwar],[MA,P.Tungnath]];
+ const ps=[],dots=[],labs=[];
+ SS.forEach(([a,c])=>{
+  const p=el('path',{d:a.map((q,i)=>(i?'L':'M')+X(q[0]).toFixed(1)+' '+Y(q[1]).toFixed(1)).join(''),class:'ac',stroke:c},svg),L=p.getTotalLength();
+  p.style.strokeDasharray=L;p.style.strokeDashoffset=L;ps.push([p,L]);
+  a.forEach(q=>dots.push(el('circle',{cx:X(q[0]),cy:Y(q[1]),r:3.5,class:'dot',stroke:c},svg)));
+  const z=a[a.length-1],tx=el('text',{x:X(85)+8,y:Y(z[1])+4,class:'v',fill:c},svg);tx.textContent=fmt(z[1]);tx.style.opacity=0;labs.push(tx)});
+ const tip=document.createElement('div');tip.className='tip';tip.style.textAlign='center';host.appendChild(tip);
+ const gd=el('line',{y1:t,y2:H-b,class:'gd'},svg);let ht;
+ const hide=()=>{tip.style.opacity=0;gd.style.opacity=0};
+ const show=ev=>{clearTimeout(ht);
+  const bb=svg.getBoundingClientRect(),x=(ev.clientX-bb.left)*W/bb.width,p=MA.reduce((m,q)=>Math.abs(X(q[0])-x)<Math.abs(X(m[0])-x)?q:m),d=p[0],g=a=>{const q=a.find(z=>z[0]==d);return q?q[1]:'–'};
+  gd.setAttribute('x1',X(d));gd.setAttribute('x2',X(d));gd.style.opacity=.6;
+  tip.innerHTML=d+' days out<br>2027: '+p[1]+' · 2026: '+g(M26)+' · 2025: '+g(M25);
+  tip.style.left=Math.max(110,Math.min(W-110,X(d)))+'px';tip.style.top=Math.max(0,Y(p[1])-52)+'px';tip.style.opacity=1};
+ svg.onpointerdown=ev=>{if(ev.pointerType!=='mouse')try{svg.setPointerCapture(ev.pointerId)}catch(e){}show(ev)};
+ svg.onpointermove=show;
+ svg.onpointerleave=ev=>{if(ev.pointerType==='mouse')hide()};
+ svg.onpointerup=ev=>{if(ev.pointerType!=='mouse')ht=setTimeout(hide,2500)};
+ svg.onpointercancel=()=>{ht=setTimeout(hide,1500)};
+ return()=>{
+  ps.forEach(([p,L],i)=>{p.style.transition='none';p.style.strokeDashoffset=L;void p.getBoundingClientRect();p.style.transition=`stroke-dashoffset 1.4s cubic-bezier(.5,0,.2,1) ${i*.25}s`;p.style.strokeDashoffset=0});
+  dots.forEach((c,i)=>{c.classList.remove('pop');void c.getBoundingClientRect();c.style.animationDelay=(.5+i*.05)+'s';c.classList.add('pop')});
+  labs.forEach((x,i)=>{x.style.transition='none';x.style.opacity=0;void x.getBoundingClientRect();x.style.transition=`opacity .5s ${1.4+i*.25}s`;x.style.opacity=1});
+ }
+}
+
+function buildMsr(){
+ built.msr=true;
+ const rd=$('#msrRidge');rd.innerHTML=rd.innerHTML;
+ const F=MB*MS[msc],f=mk(F,1232,85),lo=mk(MB*MS.low,1232,85),hi=mk(MB*MS.high,1232,85);
+ cu($('#m1'),1232);cu($('#m2'),Math.round(F/10)*10);cu($('#m3'),Math.round(F/429.09));
+ chart($('#msrCum'),{f,lo,hi,a:MA,c:P.T,ymax:120000,ref:42909,rt:'last year’s final, 42,909',h:360,xm:125,t0:85,rd:10})();
+ $('#yoyLeg').innerHTML=[['2027',P.Tungnath],['2026',P.Kalpeshwar],['2025',dark?'#8e98b4':'#5b6580']].map(([n,c])=>`<span style="--sw:${c}">${n}</span>`).join('');
+ yoy($('#msrYoy'))();
+ const rows=$('#msrRows');rows.innerHTML='';
+ MCAT.forEach(([k,a,b],i)=>{
+  const c=MC[i],r=document.createElement('div');r.className='row';
+  r.innerHTML=`<div><h3 style="color:${c}">${k}</h3><p class="n"><b>${b}</b> registered at 85 days<br>up <b>+${((b-a)/a*100).toFixed(1)}%</b> from ${a} in 2026</p><small>${(b/1232*100).toFixed(1)}% of 2027 · ${((b-a)/653*100).toFixed(1)}% of the growth</small></div><div class="cmp"><div class="cl"><span>2026</span><div class="bar"><i class="p" style="--w:${a/372*100}%;background:${c}"></i></div><em>${a}</em></div><div class="cl"><span>2027</span><div class="bar"><i style="--w:${b/372*100}%;background:${c}"></i></div><em>${b}</em></div></div>`;
+  rows.appendChild(r);
+  r._play=()=>{r.classList.remove('go');void r.offsetWidth;r.classList.add('go')};
+  io.observe(r)});
+}
+document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{
+ msc=b.dataset.m;document.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b));buildMsr()});
+let h0='';try{h0=location.hash}catch(e){}showPanel(h0==='#msr'?'msr':'goy');
+</script>
+</body>
+</html>
